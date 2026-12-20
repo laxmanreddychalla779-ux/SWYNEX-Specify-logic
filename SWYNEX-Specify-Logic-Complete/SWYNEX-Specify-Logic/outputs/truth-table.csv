@@ -1,0 +1,17 @@
+reset,enable,input_a,input_b,output,source_case_id,rule
+0,0,0,0,0,T01,"enable=0: controller disabled, output 0"
+0,0,0,1,0,T02,"enable=0: controller disabled, output 0"
+0,0,1,0,0,T03,"enable=0: controller disabled, output 0"
+0,0,1,1,0,T04,"enable=0: controller disabled, output 0"
+0,1,0,0,0,T05,enable=1 but input_a AND input_b = 0: output 0
+0,1,0,1,0,T06,enable=1 but input_a AND input_b = 0: output 0
+0,1,1,0,0,T07,enable=1 but input_a AND input_b = 0: output 0
+0,1,1,1,1,T08,"reset=0, enable=1, input_a=1, input_b=1: output 1"
+1,0,0,0,0,T09,"reset=1: reset has priority, output forced to 0"
+1,0,0,1,0,T10,"reset=1: reset has priority, output forced to 0"
+1,0,1,0,0,T11,"reset=1: reset has priority, output forced to 0"
+1,0,1,1,0,T12,"reset=1: reset has priority, output forced to 0"
+1,1,0,0,0,T13,"reset=1: reset has priority, output forced to 0"
+1,1,0,1,0,T14,"reset=1: reset has priority, output forced to 0"
+1,1,1,0,0,T15,"reset=1: reset has priority, output forced to 0"
+1,1,1,1,0,T16,"reset=1: reset has priority, output forced to 0"

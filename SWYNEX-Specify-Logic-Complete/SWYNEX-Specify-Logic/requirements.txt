@@ -1,0 +1,4 @@
+# validate.py uses only the Python standard library.
+# The two packages below are needed only for the figure and the PDF report.
+matplotlib>=3.5
+reportlab>=3.6
